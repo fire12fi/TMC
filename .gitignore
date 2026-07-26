@@ -1,0 +1,36 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Vue
+vue/node_modules/
+vue/dist/
+vue/.cache/
+vue/npm-debug.log*
+vue/yarn-error.log*
+
+# Spring Boot / Maven
+springboot/target/
+*.class
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives and local backups
+*.zip
+*.rar
+*.7z
+
+# Runtime upload files
+springboot/files/
+
+# Environment / secrets
+.env
+*.env
+application-local.yml
+application-local.yaml
